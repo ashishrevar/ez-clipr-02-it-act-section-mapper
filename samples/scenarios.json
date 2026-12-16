@@ -1,0 +1,20 @@
+[
+  {
+    "id": "C1",
+    "summary": "Fake KYC call and phishing portal impersonating a bank officer",
+    "indicators": [
+      "phishing",
+      "impersonation",
+      "otp"
+    ]
+  },
+  {
+    "id": "C2",
+    "summary": "Former contractor uses stolen credentials to wipe logs",
+    "indicators": [
+      "password",
+      "unauthorized access",
+      "dos"
+    ]
+  }
+]
